@@ -3,7 +3,6 @@ import fileinput
 inputText = [line.replace('\n', '') for line in fileinput.input('day3/input.txt')]
 
 positions = {(i, j) for i, row in enumerate(inputText) for j, char in enumerate(row) if char == '#'}
-print(positions)
 
 rows = len(inputText)
 cols = len(inputText[0])
